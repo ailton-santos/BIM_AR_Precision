@@ -1,4 +1,4 @@
-# BIM-AR-Precision 🏗️🕶️
+# BIM-AR-Precision 
 > **Immersive Augmented Reality Engine for Architectural Visualization and BIM Integration**
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -9,11 +9,11 @@
 ---
 
 ## Project Vision
-**BIM-AR-Precision** is a high-performance C++ framework built on **Unreal Engine 5** designed to overlay complex BIM (Building Information Modeling) data onto real-world construction sites using **Virtual Reality (VR)**. 
+**BIM-AR-Precision** is a high-performance C++ framework built on **Unreal Engine 5** designed to overlay complex BIM (Building Information Modeling) data onto real-world construction sites using **Augmented Reality (AR)**. 
 
 The engine focuses on **millimeter-precision alignment**, allowing engineers and architects to visualize structural elements, MEP systems, and architectural finishes before they are built.
 
-> **🔒 Confidentiality Notice:** Core rendering shaders, proprietary spatial anchoring algorithms, and commercial BIM plugins are **Private**. This repository serves as an architectural blueprint and interface demonstration.
+> ** Confidentiality Notice:** Core rendering shaders, proprietary spatial anchoring algorithms, and commercial BIM plugins are **Private**. This repository serves as an architectural blueprint and interface demonstration.
 
 ---
 
