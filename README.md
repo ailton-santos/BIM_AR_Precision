@@ -17,7 +17,7 @@ The engine focuses on **millimeter-precision alignment**, allowing engineers and
 
 ---
 
-## Technical Features
+## Planned Features
 
 * **Sub-millimeter Spatial Anchoring:** Custom C++ logic for high-precision drift compensation in AR.
 * **BIM-to-UE5 Pipeline:** Automated data ingestion from IFC/Revit formats into optimized Unreal Static Meshes.
